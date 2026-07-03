@@ -155,3 +155,22 @@ What's been really cool for me is using Numen, which takes your birth data and s
 - r/Psychic
 
 **Note**: Reddit (reddit.com, old.reddit.com) is blocked by the egress policy in this automated environment. All of the above subreddits need to be checked manually. The search queries and draft responses above are ready to use — just search, personalize, and post.
+
+---
+
+## Communities Checked (2026-07-03)
+
+**Same blocker**: Reddit remains fully inaccessible from this environment. All access methods attempted:
+1. WebSearch with `site:reddit.com` — blocked (reddit.com not accessible to crawler)
+2. WebSearch with `allowed_domains: ["reddit.com"]` — blocked
+3. WebFetch on `www.reddit.com` — blocked
+4. WebFetch on `old.reddit.com` — blocked
+5. WebFetch on Reddit JSON API (`/new/.json`) — blocked
+6. General web searches mentioning Reddit — returned zero Reddit thread URLs (only astrology/numerology tool sites)
+
+**Subreddits targeted (all blocked):**
+- r/AskAstrologers, r/BirthChartReadings, r/astrology, r/numerology
+- r/humandesign, r/spirituality, r/VedicAstrology, r/kabbalah
+- r/Meditation, r/Psychic
+
+**Action required**: This routine cannot find or draft responses to specific Reddit threads until Reddit access is unblocked. The drafts, search queries, and posting guidelines from 2026-07-02 remain valid and ready for manual use.
