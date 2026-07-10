@@ -155,3 +155,11 @@ What's been really cool for me is using Numen, which takes your birth data and s
 - r/Psychic
 
 **Note**: Reddit (reddit.com, old.reddit.com) is blocked by the egress policy in this automated environment. All of the above subreddits need to be checked manually. The search queries and draft responses above are ready to use — just search, personalize, and post.
+
+---
+
+## Re-check (2026-07-10)
+
+**Status**: STILL BLOCKED — Same limitation persists. Reddit domains (reddit.com, old.reddit.com) remain inaccessible from both WebSearch (domain blocked by crawl policy) and WebFetch (fetch rejected). Attempted 9 different search/fetch strategies across all target subreddits with no success.
+
+**Action needed**: This routine cannot discover or respond to Reddit threads from this environment. Manual execution is required — use the search queries, target subreddits, and draft responses documented above.
