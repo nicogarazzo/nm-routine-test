@@ -155,3 +155,22 @@ What's been really cool for me is using Numen, which takes your birth data and s
 - r/Psychic
 
 **Note**: Reddit (reddit.com, old.reddit.com) is blocked by the egress policy in this automated environment. All of the above subreddits need to be checked manually. The search queries and draft responses above are ready to use — just search, personalize, and post.
+
+---
+
+## Communities Checked (2026-07-11)
+
+**Still blocked — all access methods attempted:**
+1. `WebSearch` with `site:reddit.com` — blocked by domain policy (reddit.com not accessible to user agent)
+2. `WebSearch` with broad queries (no site: filter) — returns general astrology/numerology content sites but no Reddit thread URLs
+3. `WebFetch` on `www.reddit.com` — blocked ("unable to fetch from www.reddit.com")
+4. `WebFetch` on `old.reddit.com` — blocked ("unable to fetch from old.reddit.com")
+
+**Subreddits that still need manual checking (all 10 from the target list above).**
+
+**Timely context for July 2026 outreach** (from web search):
+- Mercury retrograde is active in July 2026 — expect high volume of "what's happening to me" posts in r/astrology and r/spirituality
+- Mars conjunct Uranus (July 3), Venus conjunct South Node (July 10), North Node enters Aquarius (July 26) — all major transit events driving chart-reading requests
+- 2026 is a Universal Year 1 in numerology (new beginnings) — relevant hook for r/numerology draft responses
+
+**Action required**: Nicolas needs to run the manual search queries listed above directly on Reddit, sorted by New, and use the draft responses (personalizing each one). The transit-heavy July 2026 sky means r/AskAstrologers and r/astrology should have unusually high posting volume right now.
